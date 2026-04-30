@@ -1,24 +1,9 @@
 # README
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+Este projeto é uma aplicação web simples para gerenciamento de filmes, desenvolvida como parte do curso de **Engenharia de Software**. O projeto foi construído seguindo os conceitos do livro *Engineering Software as a Service* (Fox & Patterson) e utiliza o framework **Ruby on Rails**.
 
-Things you may want to cover:
-
-* Ruby version
-
-* System dependencies
-
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+Como instalar o projeto:
+'''bash
+git clone 
+cd ./rottenpotatoes
+'''
